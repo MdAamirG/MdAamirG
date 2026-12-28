@@ -1,47 +1,17 @@
-# Mohamed Aamir
-
-**AI software engineer in Chennai.** I build LLM apps where the model suggests and plain, tested code decides.
-
-B.Tech in Information Technology, College of Engineering Guindy, Anna University (2026). **Open to full-time AI, backend and software engineering roles.**
-
-[LinkedIn](https://linkedin.com/in/mdaamirg) · [Email](mailto:mdaamir.g@gmail.com) · [Resume](./MohamedAamir.pdf)
-
-## Featured projects
-
-### [Twiggy Genie](https://github.com/MdAamirG/twiggy-genie) · [live app](https://twiggy-genie-web-beta.vercel.app)
-A food-ordering demo that works from Claude, ChatGPT, Cursor or its own web chat. An MCP server with 8 typed tools applies diet and allergy rules in code, and nothing is ordered without a yes. Its full eval run passed 55 of 55 cases with 0 rule violations. Restaurants and deliveries are simulated.
-`TypeScript` `Next.js` `Hono` `MCP` `Postgres` `Gemini`
-
-### [Landed](https://github.com/MdAamirG/landed) · [live app](https://landed-lovat.vercel.app)
-A truck driver photographs the signed delivery receipt, AI reads it at the gate, and billing exports verified trips to Tally. Works offline, with voice prompts in Hindi, Marathi and English.
-`Python` `FastAPI` `React` `TypeScript` `Postgres` `Gemini vision`
-
-### [Talent Market Scout](https://github.com/MdAamirG/Talent-Market-Scout) · [live demo](https://talent-market-scout-build.streamlit.app)
-A LangGraph agent that turns a hiring request into a brief on demand, pay and skills, built from real job postings. It pauses to ask a person when the request is unclear.
-`Python` `LangGraph` `Gemini` `Streamlit`
-
-### [Boardroom for Paperclip](https://github.com/MdAamirG/paperclip-plugin-boardroom) · [npm](https://www.npmjs.com/package/paperclip-plugin-boardroom)
-An open-source plugin that lets several AI agents discuss one decision in turns, led by a person, and ends in a written decision record.
-`TypeScript` `Postgres` `Plugin SDK`
-
-## More work
-
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [Trendly support agent](https://github.com/MdAamirG/trendly-ai-support-agent) | Handles order, return and exchange requests, with every policy decision made by a rule engine | LangGraph, FastAPI |
-| [Performance Query RAG](https://github.com/MdAamirG/Performance-Query-RAG-Assistant) | Explains slow database queries using similar past cases | Chroma, Gemini |
-| [GentleCare](https://github.com/MdAamirG/GentleCare) | Connects elders and caregivers in real time | React Native, Flask, Socket.IO |
-| [Auralis](https://github.com/MdAamirG/Auralis) | Serverless music streaming | AWS Lambda, S3, CloudFront |
-
-## Tools I use
-
-- **Languages:** Python, TypeScript, JavaScript, C++, SQL
-- **AI:** LangGraph, MCP, RAG, structured output, evals, Gemini
-- **Backend and web:** FastAPI, Flask, Postgres, React, Next.js
-- **Cloud and delivery:** AWS, Docker, GitHub Actions, Vercel, Render
-
-## Credentials
-
-- Ranked 164 of 8,365 at my university on GeeksforGeeks (top 2%)
-- Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate
-- AWS Academy Cloud Foundations
+<p>
+<a href="https://linkedin.com/in/mdaamirg"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/0-roof-night-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/0-roof-night.svg"><source media="(max-width: 600px)" srcset="assets/0-roof-mobile.svg"><img src="assets/0-roof.svg" width="100%" align="top" alt="Mohamed Aamir, AI software engineer in Chennai. Open to full-time AI, backend and software roles. I build AI that takes food orders, checks receipts, reads job markets and runs meetings."></picture></a>
+<a href="https://github.com/MdAamirG/twiggy-genie"><picture><source media="(max-width: 600px)" srcset="assets/1-twiggy-genie-mobile.svg"><img src="assets/1-twiggy-genie.svg" width="100%" align="top" alt="Twiggy Genie: a food-ordering demo for Claude and ChatGPT. Allergy rules live in code, so no prompt can break them. 55 of 55 evals passed. TypeScript, Next.js, MCP, Postgres."></picture></a>
+<a href="https://twiggy-genie-web-beta.vercel.app"><img src="assets/sign-live.svg" width="50%" align="top" alt="Open the live Twiggy Genie app"></a><a href="https://github.com/MdAamirG/twiggy-genie"><img src="assets/sign-code.svg" width="50%" align="top" alt="See the code for Twiggy Genie"></a>
+<a href="https://github.com/MdAamirG/landed"><picture><source media="(max-width: 600px)" srcset="assets/2-landed-mobile.svg"><img src="assets/2-landed.svg" width="100%" align="top" alt="Landed: a driver snaps the signed lorry receipt, AI checks it at the gate, and the trip is ready to bill. Python, FastAPI, React, Gemini vision."></picture></a>
+<a href="https://landed-lovat.vercel.app"><img src="assets/sign-live.svg" width="50%" align="top" alt="Open the live Landed app"></a><a href="https://github.com/MdAamirG/landed"><img src="assets/sign-code.svg" width="50%" align="top" alt="See the code for Landed"></a>
+<a href="https://github.com/MdAamirG/Talent-Market-Scout"><picture><source media="(max-width: 600px)" srcset="assets/3-talent-market-scout-mobile.svg"><img src="assets/3-talent-market-scout.svg" width="100%" align="top" alt="Talent Market Scout: asks what you are hiring for, reads the real job postings, and reports demand, pay and skills. Python, LangGraph, Gemini, Streamlit."></picture></a>
+<a href="https://talent-market-scout-build.streamlit.app"><img src="assets/sign-live.svg" width="50%" align="top" alt="Open the live Talent Market Scout app"></a><a href="https://github.com/MdAamirG/Talent-Market-Scout"><img src="assets/sign-code.svg" width="50%" align="top" alt="See the code for Talent Market Scout"></a>
+<a href="https://github.com/MdAamirG/paperclip-plugin-boardroom"><picture><source media="(max-width: 600px)" srcset="assets/4-boardroom-mobile.svg"><img src="assets/4-boardroom.svg" width="100%" align="top" alt="Boardroom: AI agents debate one decision in turns while a person leads, ending in a written record. TypeScript, Postgres, Paperclip plugin."></picture></a>
+<a href="https://www.npmjs.com/package/paperclip-plugin-boardroom"><img src="assets/sign-npm.svg" width="50%" align="top" alt="Get Boardroom on npm"></a><a href="https://github.com/MdAamirG/paperclip-plugin-boardroom"><img src="assets/sign-code.svg" width="50%" align="top" alt="See the code for Boardroom"></a>
+<a href="https://github.com/MdAamirG/trendly-ai-support-agent"><picture><source media="(max-width: 600px)" srcset="assets/6-trendly-mobile.svg"><img src="assets/6-trendly.svg" width="50%" align="top" alt="Trendly support agent: handles orders and returns, and rules make every policy call. LangGraph, FastAPI."></picture></a><a href="https://github.com/MdAamirG/Performance-Query-RAG-Assistant"><picture><source media="(max-width: 600px)" srcset="assets/6-queries-mobile.svg"><img src="assets/6-queries.svg" width="50%" align="top" alt="Performance Query RAG Assistant: explains slow database queries by finding similar past cases. Chroma, Gemini."></picture></a>
+<a href="https://github.com/MdAamirG/GentleCare"><picture><source media="(max-width: 600px)" srcset="assets/6-care-mobile.svg"><img src="assets/6-care.svg" width="50%" align="top" alt="GentleCare: connects elders and their caregivers in real time. React Native, Flask, Socket.IO."></picture></a><a href="https://github.com/MdAamirG/Auralis"><picture><source media="(max-width: 600px)" srcset="assets/6-music-mobile.svg"><img src="assets/6-music.svg" width="50%" align="top" alt="Auralis: music streaming that runs on serverless AWS. Lambda, S3, CloudFront."></picture></a>
+<a href="https://github.com/MdAamirG?tab=repositories"><picture><source media="(max-width: 600px)" srcset="assets/7-workshop-mobile.svg"><img src="assets/7-workshop.svg" width="100%" align="top" alt="Workshop, what I build with. Languages: Python, TypeScript, JavaScript, C++, SQL. AI: LangGraph, MCP, RAG, evals, Gemini. Backend and web: FastAPI, Flask, Postgres, React, Next.js. Cloud and delivery: AWS, Docker, GitHub Actions, Vercel, Render."></picture></a>
+<a href="https://linkedin.com/in/mdaamirg"><picture><source media="(max-width: 600px)" srcset="assets/8-trophy-room-mobile.svg"><img src="assets/8-trophy-room.svg" width="100%" align="top" alt="Trophy room. B.Tech IT 2026, College of Engineering Guindy, Anna University. Ranked 164 of 8,365 at my university on GeeksforGeeks, top 2%. Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate. AWS Academy Cloud Foundations."></picture></a>
+<a href="https://linkedin.com/in/mdaamirg"><img src="assets/5-linkedin.svg" width="33.33%" align="top" alt="LinkedIn"></a><a href="mailto:mdaamir.g@gmail.com"><img src="assets/5-email.svg" width="33.33%" align="top" alt="Email me"></a><a href="./MohamedAamir.pdf"><img src="assets/5-resume.svg" width="33.33%" align="top" alt="Resume"></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/6-road-night.svg"><img src="assets/6-road.svg" width="100%" align="top" alt="An auto-rickshaw and a delivery scooter driven by robots pass by."></picture>
+</p>
